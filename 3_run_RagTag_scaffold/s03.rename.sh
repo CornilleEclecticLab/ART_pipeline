@@ -1,0 +1,2 @@
+mv output/s01.ref1/Ppy362_CCS3.HiFiasm.hap1/ragtag.scaffold.fasta Ppy362_CCS3.HiFiasm.hap1/Ppy362_CCS3.HiFiasm.hap1.RagSU.fasta
+mv output/s01.ref1/Ppy362_CCS3.HiFiasm.hap2/ragtag.scaffold.fasta Ppy362_CCS3.HiFiasm.hap2/Ppy362_CCS3.HiFiasm.hap2.RagSU.fasta

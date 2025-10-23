@@ -1,0 +1,3 @@
+the s01, s02, s03 and s04 perl scripts will produce as many sh scripts as necessary considering the number of assemblies 
+and the number of genetic map available 
+Careful : on s04.run_Allmaps.pl, line 25 has to be modified
