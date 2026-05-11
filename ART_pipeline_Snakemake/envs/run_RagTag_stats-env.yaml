@@ -1,0 +1,7 @@
+name: RagTag_SnakemakEnv
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - seqkit

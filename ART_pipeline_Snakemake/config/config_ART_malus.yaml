@@ -1,0 +1,52 @@
+# Configfile
+
+results_dir: "/scratch/ss20440/ART_pipeline/ART_pipeline_Snakemake/malus_example"
+
+samples:
+    malus_example: "data/malus_example.hap1.fa" #from hifiasm
+
+# Parameters
+clade: Rosales
+
+# For rule prepare_ALLMAPS
+probeSeq: "data/SNP_probeSeq/probeSeq.fa"
+Map_GD: "data/Map/GD.txt" # Source: Howard2021
+
+# For rule run_RagTag_scaffold
+
+RagTag_ref_fasta:
+    Fuji_hap_A: "data/RagTag_ref/Fuji_hap_A.Chr.fa"
+    GCA_033882905.1_COP: "data/RagTag_ref/GCA_033882905.1_COP_genomic.fa"
+# Requirement:
+# Each RagTag reference FASTA must have an associated scaffold exclusion list file
+# located in the same directory and following this naming convention:
+#
+# <reference_fasta>_scaffold_list.txt
+#
+# Examples:
+# data/RagTag_ref/Fuji_hap_A.Chr.fa_scaffold_list.txt
+# data/RagTag_ref/GCA_033882905.1_COP_genomic.fa_scaffold_list.txt
+#
+# This file should contain scaffold names to exclude during RagTag rescaffolding.
+
+chrs:
+    - chr1
+    - chr2
+    - chr3
+    - chr4
+    - chr5
+    - chr6
+    - chr7
+    - chr8
+    - chr9
+    - chr10
+    - chr11
+    - chr12
+    - chr13
+    - chr14
+    - chr15
+    - chr16
+    - chr17
+
+threads:
+    workflow.cores if workflow.cores else 8

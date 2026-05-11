@@ -1,0 +1,8 @@
+name: prepALLMAPS-snakemakEnv
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - blast=2.16 # contains makeblastdb, blastn, etc.
+  - python=3.11
+  - perl

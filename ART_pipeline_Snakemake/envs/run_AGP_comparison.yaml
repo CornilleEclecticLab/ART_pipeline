@@ -1,0 +1,7 @@
+name: run_AGP_comparison-snakemakEnv
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - perl
+  - perl-app-cpanminus

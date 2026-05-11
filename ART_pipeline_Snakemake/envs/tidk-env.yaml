@@ -1,0 +1,8 @@
+name: tidk-snakemakEnv
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - tidk
+  - python>=3.8
+  - perl

@@ -1,0 +1,6 @@
+name: perl-snakemakEnv
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - perl
